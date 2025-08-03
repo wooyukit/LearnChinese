@@ -122,12 +122,28 @@ The Learn Chinese Word application is designed to help users learn Chinese words
   - Difficulty levels
   - Results tracking
 
+### Architecture & Development Approach
+
+- **Clean Architecture** with distinct layers:
+  - Presentation Layer: MVVM pattern for UI logic separation
+  - Domain Layer: Business logic and use cases
+  - Data Layer: Repositories and data sources
+  
+- **Test-Driven Development (TDD)**
+  - Write tests before implementation code
+  - Maintain high test coverage for all layers
+  - Unit tests for business logic and use cases
+  - Integration tests for data flows
+  - UI tests for critical user journeys
+
 ### Infrastructure
 
 - **SwiftData** for local data storage
 - **CloudKit** for user data synchronization
 - **AVFoundation** for audio playback
 - **SwiftUI** for user interface
+- **Combine** for reactive programming
+- **XCTest** for comprehensive testing
 
 ### Integrations
 
@@ -162,8 +178,25 @@ The Learn Chinese Word application is designed to help users learn Chinese words
 
 ## Development Timeline
 
-- **Phase 1** (3 months): Core vocabulary system and flashcards
-- **Phase 2** (2 months): Quiz and assessment features
-- **Phase 3** (2 months): Progress tracking and social features
-- **Phase 4** (1 month): Beta testing and refinement
-- **Phase 5**: Initial release
+- **Phase 1** (3 months):  
+  - Project setup with Clean Architecture and MVVM structure
+  - Core vocabulary system and flashcards
+  - Establish TDD practices and baseline test coverage
+
+- **Phase 2** (2 months):  
+  - Quiz and assessment features
+  - Continuous integration for automated testing
+
+- **Phase 3** (2 months):  
+  - Progress tracking and social features
+  - Performance optimization and testing
+
+- **Phase 4** (1 month):  
+  - Beta testing and refinement
+  - User feedback integration
+  - Final QA and test coverage verification
+
+- **Phase 5**:  
+  - Initial release
+  - Post-launch monitoring and analytics
+  - Preparation for iterative improvements

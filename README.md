@@ -18,10 +18,22 @@ LearnChinese is a comprehensive language learning application that provides a st
 
 ## Technology Stack
 
-- SwiftUI for modern, responsive UI
-- SwiftData for local persistence
-- CloudKit for user data synchronization
-- AVFoundation for audio playback
+- **Architecture**:
+  - Clean Architecture design principles
+  - MVVM (Model-View-ViewModel) pattern
+  - Separation of concerns with modular components
+  - Dependency injection for testability
+- **UI Framework**:
+  - SwiftUI for modern, declarative UI
+  - Combine framework for reactive programming
+- **Data Management**:
+  - SwiftData for local persistence
+  - CloudKit for user data synchronization
+- **Media**:
+  - AVFoundation for audio playback
+- **Testing**:
+  - XCTest for unit and UI testing
+  - TestFlight for beta testing
 
 ## Development Status
 
